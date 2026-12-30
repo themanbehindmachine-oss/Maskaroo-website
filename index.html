@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maskaroo: hide private data before AI sees it</title><meta name="description" content="Chrome and Edge extension that masks private data before you paste into AI chats, and restores it in the reply."><link rel="icon" href="favicon.png">
+<style>
+:root{color-scheme:light dark;--bg:#f3f8f6;--card:#fff;--ink:#0d201b;--mute:#53695f;--teal:#136b59;--sun:#ffc857}
+@media(prefers-color-scheme:dark){:root{--bg:#081512;--card:#11241f;--ink:#ecf7f3;--mute:#a3bdb3}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,sans-serif}a{color:inherit}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+.hero{background:radial-gradient(circle at 80% 20%,#1f9c80,transparent 45%),linear-gradient(135deg,#06241e,#136b59);color:#fff;padding:24px 0 90px;clip-path:polygon(0 0,100% 0,100% 94%,0 100%)}
+nav{display:flex;align-items:center;gap:20px}nav img{width:44px}nav strong{margin-right:auto;font-size:22px}nav a{text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px;align-items:center}
+h1{font-size:clamp(36px,6vw,62px);line-height:1.08;margin:48px 0 16px;letter-spacing:-1px}h1 em{font-style:normal;color:var(--sun)}
+h2{font-size:34px;text-align:center;margin:70px 0 28px}
+.mascot{width:min(320px,75%);display:block;margin:40px auto 0;filter:drop-shadow(0 30px 40px #0008);animation:hop 4s ease-in-out infinite}
+@keyframes hop{50%{transform:translateY(-16px)}}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:26px}
+.btn{background:var(--sun);color:#10201c;padding:14px 26px;border-radius:99px;font-weight:700;text-decoration:none;box-shadow:0 8px 24px #0004;transition:transform .2s}
+.btn:hover{transform:translateY(-3px)}.btn.badge{background:none;padding:0;box-shadow:none}.btn img{height:58px;display:block}
+.demo{margin:-40px auto 0;max-width:760px;position:relative;box-shadow:0 30px 60px #0003}
+code{display:block;padding:14px;border-radius:12px;background:var(--bg);margin:8px 0;overflow-wrap:anywhere}mark{background:var(--sun);color:#10201c;border-radius:5px;padding:0 4px}
+.card{background:var(--card);border:1px solid #7fa89a40;border-radius:20px;padding:24px;box-shadow:0 10px 30px #0b3d3012}
+.features .card{align-self:stretch;transition:transform .25s,box-shadow .25s}.features .card:hover{transform:translateY(-6px);box-shadow:0 20px 40px #0b3d3033}
+.card span{font-size:30px;display:inline-grid;place-items:center;width:58px;height:58px;border-radius:16px;background:linear-gradient(135deg,#136b5933,#ffc85766)}
+.price{text-align:center;align-self:stretch}.price b{font-size:44px;display:block}.price small{color:var(--mute)}
+.best{background:linear-gradient(160deg,#136b59,#06241e);color:#fff;border-color:var(--sun);border-width:3px}.best small{color:var(--sun)}
+.legal{margin:20px 0;font-size:15px;color:var(--mute)}.legal h2{text-align:left;font-size:20px;margin:0}
+@media(max-width:600px){nav a{display:none}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header class="hero"><div class="wrap"><nav><img src="logo.png" alt=""><strong>Maskaroo</strong><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#privacy">Privacy</a></nav>
+<div class="grid"><div><h1>Hide private data <em>before AI sees it.</em></h1><p>Paste into AI chats with names, keys and card numbers swapped for placeholders, then restore them in the reply.</p><div class="cta"><a class="btn" href="#" data-badge="chrome-badge.png">Add to Chrome</a><a class="btn" href="#" data-badge="edge-badge.png">Add to Edge</a></div><p><small>Masking runs on your device.</small></p></div>
+<img class="mascot" src="logo.png" alt="Maskaroo, a masked kangaroo"></div></div></header>
+<main class="wrap"><div class="card demo"><strong>You paste</strong><code>Email <mark>jane@example.com</mark>, card <mark>4111 1111 1111 1111</mark></code><strong>AI receives</strong><code>Email <mark>[EMAIL_1]</mark>, card <mark>[CARD_1]</mark></code></div>
+<h2 id="features">Everything that keeps data in your pouch</h2><div class="grid features"><div class="card"><span>⚡</span><h3>Mask on paste</h3><p>Works in ChatGPT, Claude and Gemini, and warns before file attachments.</p></div><div class="card"><span>↩️</span><h3>One-click restore</h3><p>Put your real values back into the AI’s reply.</p></div><div class="card"><span>📄</span><h3>File cleaner</h3><p>Clean CSV, .env and log files before you share them.</p></div><div class="card"><span>🖼️</span><h3>Screenshot masking</h3><p>Blacks out sensitive English text in images.</p></div><div class="card"><span>🗂️</span><h3>Client profiles</h3><p>Separate words and restore memory for each client.</p></div><div class="card"><span>⌨️</span><h3>Shortcuts and never-mask list</h3><p>Work faster and cut false alarms.</p></div></div>
+<p style="text-align:center">Automatic detection can miss things. Always check before you send.</p>
+<h2 id="pricing">Simple pricing</h2><div class="grid"><div class="card price "><h3>Free</h3><b>$0</b><small>forever</small><p>Each day: 5 texts up to 1,000 characters, 2 files up to 50 lines and 20 KB, and 3 screenshots. 2 clients, 3 words each</p></div><div class="card price best"><h3>Pro yearly</h3><b>$19</b><small>a year</small><p>Unlimited text, files up to 1 MB, screenshots, clients and words</p></div><div class="card price "><h3>Pro monthly</h3><b>$1.99</b><small>a month</small><p>Unlimited text, files up to 1 MB, screenshots, clients and words</p></div></div>
+<h2>Ready to paste with confidence?</h2><div class="cta" style="justify-content:center"><a class="btn" href="#" data-badge="chrome-badge.png">Add to Chrome</a><a class="btn" href="#" data-badge="edge-badge.png">Add to Edge</a></div>
+<section class="card legal" id="privacy"><h2>Privacy policy</h2>
+<p>Maskaroo processes your text, files and images on your device. It does not send them to us or to any server. Text you choose to paste into another service is covered by that service’s policy.</p>
+<p>Original values are held in browser session memory and cleared when the browser closes. Settings, client names, custom words, the never-mask list and any license key are stored in your browser.</p>
+<p>If you activate Pro, your license key is sent to Dodo Payments to check it. Dodo Payments handles purchases and receives your payment details; we never see your card number. If you email us, we receive your address and message.</p></section>
+<section class="card legal" id="refunds"><h2>Cancellations and refunds</h2>
+<p>You can cancel a subscription at any time and keep Pro until the paid period ends. Email us within 14 days of a charge to ask for a refund.</p></section>
+<section class="card legal" id="contact"><h2>Contact</h2><p><a href="mailto:YOUR_EMAIL">YOUR_EMAIL</a></p>
+<p>Maskaroo is not affiliated with OpenAI, Anthropic, Google or Microsoft.</p></section>
+</main>
+<script>
+for(const a of document.querySelectorAll('[data-badge]')){const i=new Image();i.alt=a.textContent;i.onload=()=>{a.textContent='';a.classList.add('badge');a.append(i)};i.src=a.dataset.badge}
+</script></body></html>
